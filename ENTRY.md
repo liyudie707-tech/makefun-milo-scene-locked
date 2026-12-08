@@ -34,6 +34,7 @@ Locked visual parameters:
 - **Lighting rule:** the lantern is always the key light. Milo is always lit warm from the lantern side, cool from the street side. If the lantern is off-screen, its glow direction is still respected.
 - **Camera grammar:** only three shot sizes (wide street / medium Milo / close lantern-or-face), eye-level with the cat (low camera), slow push-ins only. No handheld shake, no drone shots — the calm is part of the look.
 - **Rain continuity:** rain density and angle are a named preset ("Rain-1: fine diagonal, backlit") reused in every prompt block; puddle reflections are mandatory in any street-level frame.
+- **Master frame rule:** one approved wide shot of the street is the spatial master; every closer angle is generated conditioned on it (image reference or depth), so the lantern never migrates across the street between shots.
 
 ## Lock 3 — The Sound Bible
 
